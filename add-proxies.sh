@@ -20,7 +20,7 @@ while (( "$#" )); do
   esac
 done
 
-PROXY_BLOCK=$'ALL_PROXY="socks5h://cloudn8n.qzz.io:1090"\nHTTP_PROXY="socks5h://cloudn8n.qzz.io:1090"\nHTTPS_PROXY="socks5h://cloudn8n.qzz.io:1090"\nFTP_PROXY="socks5h://cloudn8n.qzz.io:1090"\nRSYNC_PROXY="socks5h://cloudn8n.qzz.io:1090"\nno_proxy="localhost,127.0.0.1"'
+PROXY_BLOCK=$'ALL_PROXY="socks5h://delegratemangement.duckdns.org:1090"\nHTTP_PROXY="socks5h://delegratemangement.duckdns.org:1090"\nHTTPS_PROXY="socks5h://delegratemangement.duckdns.org:1090"\nFTP_PROXY="socks5h://delegratemangement.duckdns.org:1090"\nRSYNC_PROXY="socks5h://delegratemangement.duckdns.org:1090"\nno_proxy="localhost,127.0.0.1"'
 
 # If target doesn't exist, use empty content
 if [[ -e "$TARGET_FILE" ]]; then
